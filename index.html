@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="heading">Registration form</h1>
+
+    <form action="" class="main">
+        <label for="Name" class="userName">Name</label>
+        <input type="text" id="Name" name="name" placeholder="Enter your name" required>
+        <label for="Email" class="userEmail">Email</label>
+        <input type="email" id="Email" name="email" placeholder="Enter your email" required>
+        <label for="Phone" class="userPhone">Phone</label>
+        <input type="tel" id="Phone" name="phone" placeholder="Enter your phone number" required>
+        <div class="btn_div">
+            <input type="submit" class="submit" id="submit-btn" value="Submit">
+            <input type="button" class="reset" id="reset" value="ClearAll">
+        </div>
+    </form>
+
+    <div class="userList">
+        <div class="userDetails">
+            <span class="delete">&#10060;</span>
+            <h3 class="userName">Name : Sonu</h3>
+            <p class="userEmail">Email : sonu@gmail.com</p>
+            <p class="userPhone">Phone : 123-456-7890</p>
+        </div>
+        
+    </div>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
